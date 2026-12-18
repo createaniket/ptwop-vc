@@ -1,0 +1,10 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+        <!-- Dark window behind the JS UI so launch and screen changes never flash white. -->
+        <item name="android:windowBackground">@color/app_background</item>
+    </style>
+
+</resources>
